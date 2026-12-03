@@ -7,6 +7,7 @@
 //! The simulation itself ([`sim`], [`core`], [`automata`], [`rle`], [`export`])
 //! has no UI dependency; [`app`] and [`cli`] are the two front-ends.
 
+#[cfg(feature = "gui")]
 pub mod app;
 pub mod automata;
 pub mod cli;

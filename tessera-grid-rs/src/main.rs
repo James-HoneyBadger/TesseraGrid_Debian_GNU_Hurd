@@ -5,14 +5,15 @@
 
 use clap::Parser;
 
+#[cfg(feature = "gui")]
 use tessera_grid::app::TesseraGridApp;
 use tessera_grid::cli::{self, Cli};
 
-fn main() -> eframe::Result<()> {
+fn main() {
     let args = Cli::parse();
     if args.is_headless() {
         match cli::run(&args) {
-            Ok(()) => return Ok(()),
+            Ok(()) => return,
             Err(err) => {
                 use std::io::Write as _;
                 let _ = writeln!(std::io::stderr(), "tessera: {err}");
@@ -21,6 +22,20 @@ fn main() -> eframe::Result<()> {
         }
     }
 
+    #[cfg(feature = "gui")]
+    if let Err(err) = run_gui() {
+        eprintln!("tessera: {err}");
+        std::process::exit(1);
+    }
+    #[cfg(not(feature = "gui"))]
+    {
+        eprintln!("tessera: GUI disabled; use --help for headless options");
+        std::process::exit(2);
+    }
+}
+
+#[cfg(feature = "gui")]
+fn run_gui() -> eframe::Result<()> {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title("Tessera Grid")

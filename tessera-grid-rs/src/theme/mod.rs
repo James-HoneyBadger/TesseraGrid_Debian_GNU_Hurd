@@ -5,8 +5,10 @@
 //! egui starts from a dark or light base. [`Theme::accent`] adapts the
 //! per-mode accent so titles and charts stay readable on light backgrounds.
 
+#[cfg(feature = "gui")]
 use egui::Color32;
 
+#[cfg(feature = "gui")]
 mod palettes;
 
 /// The available color themes.
@@ -83,6 +85,7 @@ impl Theme {
     /// Accent used for widget chrome: focus rings, selection and active
     /// strokes. Contemporary Classic uses a restrained honey/amber instead of
     /// the per-mode accent so the interface stays understated.
+#[cfg(feature = "gui")]
     pub fn chrome_accent(self, mode: &str) -> Color32 {
         if self == Self::ContemporaryClassic {
             Color32::from_rgb(176, 116, 24)
@@ -99,6 +102,7 @@ impl Theme {
     }
 
     /// Mode accent adjusted for readability on this theme's background.
+#[cfg(feature = "gui")]
     pub fn accent(self, mode: &str) -> Color32 {
         let base = mode_accent_color(mode);
         if self.is_dark() {
@@ -109,12 +113,14 @@ impl Theme {
     }
 
     /// Concrete colors for this theme.
+#[cfg(feature = "gui")]
     pub fn colors(self) -> ThemeColors {
         palettes::colors(self)
     }
 }
 
 /// Concrete colors for one theme.
+#[cfg(feature = "gui")]
 pub struct ThemeColors {
     /// Window background (`Visuals::window_fill`).
     pub window: Color32,
@@ -136,6 +142,7 @@ pub struct ThemeColors {
     cells: [Color32; 9],
 }
 
+#[cfg(feature = "gui")]
 impl ThemeColors {
     /// Canvas background (state 0).
     pub fn background(&self) -> Color32 {
@@ -151,12 +158,14 @@ impl ThemeColors {
     }
 }
 
+#[cfg(feature = "gui")]
 pub(crate) fn aging_color(base: Color32, age: u32) -> Color32 {
     let t = (age as f32 / 200.0).min(1.0);
     let warm = Color32::from_rgb(255, 180, 40);
     mix(base, warm, t)
 }
 
+#[cfg(feature = "gui")]
 pub(crate) fn mode_accent_color(mode: &str) -> Color32 {
     match mode {
         "Conway's Game of Life" => rgb(0, 180, 220),
@@ -173,10 +182,12 @@ pub(crate) fn mode_accent_color(mode: &str) -> Color32 {
     }
 }
 
+#[cfg(feature = "gui")]
 fn rgb(r: u8, g: u8, b: u8) -> Color32 {
     Color32::from_rgb(r, g, b)
 }
 
+#[cfg(feature = "gui")]
 fn mix(from: Color32, to: Color32, t: f32) -> Color32 {
     let lerp = |a: u8, b: u8| (a as f32 * (1.0 - t) + b as f32 * t) as u8;
     Color32::from_rgb(
@@ -186,6 +197,7 @@ fn mix(from: Color32, to: Color32, t: f32) -> Color32 {
     )
 }
 
+#[cfg(feature = "gui")]
 fn darken(color: Color32, factor: f32) -> Color32 {
     Color32::from_rgb(
         (color.r() as f32 * factor) as u8,
@@ -194,7 +206,7 @@ fn darken(color: Color32, factor: f32) -> Color32 {
     )
 }
 
-#[cfg(test)]
+#[cfg(all(test, feature = "gui"))]
 mod tests {
     use super::*;
 
