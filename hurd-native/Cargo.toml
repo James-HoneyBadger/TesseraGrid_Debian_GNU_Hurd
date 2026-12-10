@@ -6,3 +6,11 @@ rust-version = "1.85"
 license = "MIT"
 [workspace]
 [dependencies]
+
+[features]
+x11 = []
+
+[[bin]]
+name = "tessera-x11"
+path = "src/bin/tessera-x11.rs"
+required-features = ["x11"]
