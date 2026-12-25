@@ -1,14 +1,16 @@
 <p align="center"><img src="hb-classic-banner.svg" alt="Tessera Grid — Native cellular simulation; Honey Badger Universe LLC" width="960"></p>
 
-# Tessera Grid
+# TesseraGrid for Debian GNU/Hurd
 
-*Honey Badger Universe LLC*
+A personal platform port maintained by James Temple, based on the [Honey Badger Universe LLC TesseraGrid engine](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid). Existing upstream MIT rights and attribution are preserved; see [NOTICE.md](NOTICE.md).
+
+[Hurd release downloads](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd/releases). The following inherited overview describes the upstream application; not every upstream platform feature has been separately qualified for Hurd.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust: 1.95+](https://img.shields.io/badge/Rust-1.95%2B-orange.svg)](https://www.rust-lang.org/)
-[![CI](https://github.com/James-HoneyBadger/TesseraGrid/actions/workflows/ci.yml/badge.svg)](https://github.com/James-HoneyBadger/TesseraGrid/actions/workflows/ci.yml)
-[![Release](https://github.com/James-HoneyBadger/TesseraGrid/actions/workflows/release.yml/badge.svg)](https://github.com/James-HoneyBadger/TesseraGrid/actions/workflows/release.yml)
-[![Security audit](https://github.com/James-HoneyBadger/TesseraGrid/actions/workflows/audit.yml/badge.svg)](https://github.com/James-HoneyBadger/TesseraGrid/actions/workflows/audit.yml)
+[![CI](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/ci.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/ci.yml)
+[![Release](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/release.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/release.yml)
+[![Security audit](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/audit.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/audit.yml)
 
 > A fast, native cellular-automaton simulator built with **Rust** and **egui**.
 
@@ -20,7 +22,7 @@
 
 The browser edition requires no download, installation or account. It supports Conway's Game of Life, Langton's Ant, Wireworld, built-in patterns and playback controls directly in your browser using the native Rust engine compiled to WebAssembly.
 
-This is a **limited preview**, not the full desktop application. For all automata, editing, analysis, export and saved experiments, use the native application. [Browser preview source and documentation](https://github.com/James-HoneyBadger/TesseraGrid/tree/feature/browser-edition).
+This is a **limited preview**, not the full desktop application. For all automata, editing, analysis, export and saved experiments, use the native application. [Browser preview source and documentation](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/tree/feature/browser-edition).
 
 ![Tessera Grid screenshot](docs/screenshot.png)
 
