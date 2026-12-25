@@ -1,4 +1,4 @@
-<p align="center"><img src="hb-classic-banner.svg" alt="Tessera Grid — Native cellular simulation; Honey Badger Universe LLC" width="960"></p>
+<p align="center"><img src="hb-classic-banner.svg" alt="TesseraGrid — upstream cellular simulation project" width="960"></p>
 
 # TesseraGrid for Debian GNU/Hurd
 
@@ -56,7 +56,7 @@ guide](docs/snap-store.md) for details.
 Requires Rust 1.95 or newer and platform build dependencies; see the [user guide](docs/user-guide.md#detailed-prerequisites).
 
 ```bash
-git clone https://github.com/James-HoneyBadger/TesseraGrid.git
+git clone https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd.git TesseraGrid
 cd TesseraGrid
 ./run-simulation.sh
 ```
@@ -143,4 +143,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for the original LLC engine and personal port contributions.
