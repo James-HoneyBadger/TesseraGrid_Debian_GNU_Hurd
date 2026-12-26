@@ -2,6 +2,8 @@
 
 # TesseraGrid for Debian GNU/Hurd
 
+[Project Wiki](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd/wiki)
+
 A personal platform port maintained by James Temple, based on the [Honey Badger Universe LLC TesseraGrid engine](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid). Existing upstream MIT rights and attribution are preserved; see [NOTICE.md](NOTICE.md).
 
 [Hurd release downloads](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd/releases). The following inherited overview describes the upstream application; not every upstream platform feature has been separately qualified for Hurd.
