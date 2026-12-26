@@ -2,6 +2,10 @@
 
 # TesseraGrid for Debian GNU/Hurd
 
+<!-- hbu-portfolio-badges -->
+[![Release](https://img.shields.io/github/v/release/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd?include_prereleases)](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd/releases) [![License](https://img.shields.io/github/license/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 [Project Wiki](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd/wiki)
 
 A personal platform port maintained by James Temple, based on the [Honey Badger Universe LLC TesseraGrid engine](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid). Existing upstream MIT rights and attribution are preserved; see [NOTICE.md](NOTICE.md).
@@ -10,9 +14,9 @@ A personal platform port maintained by James Temple, based on the [Honey Badger 
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust: 1.95+](https://img.shields.io/badge/Rust-1.95%2B-orange.svg)](https://www.rust-lang.org/)
-[![CI](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/ci.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/ci.yml)
-[![Release](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/release.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/release.yml)
-[![Security audit](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/audit.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/audit.yml)
+[![Upstream CI](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/ci.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/ci.yml)
+[![Upstream Release](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/release.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/release.yml)
+[![Upstream Security audit](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/audit.yml/badge.svg)](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/actions/workflows/audit.yml)
 
 > A fast, native cellular-automaton simulator built with **Rust** and **egui**.
 
