@@ -1,5 +1,9 @@
 # Contributing to Tessera Grid
 
+## Contribution target
+
+Open an issue first to agree on a contribution branch. If an existing development or maintenance branch is appropriate, branch from it and target it in your pull request; otherwise the maintainer will confirm the base. Do not assume the default branch is the right target. Do not target a stable release branch without maintainer agreement. The stable `main` branch requires pull requests for everyone, including the maintainer; force pushes and deletion are blocked. Existing CI and review requirements apply. Releases and golden versions remain maintainer decisions. For common guidance, see the [shared contribution policy](https://github.com/James-HoneyBadger/.github/blob/main/CONTRIBUTING.md).
+
 Thanks for your interest in contributing! This guide covers setup, workflow, and standards for Tessera Grid (crate `tessera-grid`, binary `tessera`).
 
 ---
@@ -71,10 +75,10 @@ cargo build --release
 ## Workflow
 
 1. **Fork** the repository and clone your fork.
-2. **Create a branch** from `master`:
+2. **Confirm the contribution target in an issue**, then create a branch from it:
 
    ```bash
-   git checkout -b feature/my-feature
+   git checkout -b feature/my-feature origin/CONFIRMED-BRANCH
    ```
 
 3. **Make your changes** – keep commits focused and well-described.
@@ -88,7 +92,7 @@ cargo build --release
    cargo deny check                     # advisories, licenses, banned crates
    ```
 
-5. **Open a pull request** against `master`.
+5. **Open a pull request** against the agreed contribution branch.
 
 ---
 
@@ -319,7 +323,7 @@ For general questions and ideas, use [GitHub Discussions](https://github.com/Jam
 
 ## Pull Request Checklist
 
-- [ ] Branch is up to date with `master`
+- [ ] Branch is up to date with the confirmed contribution target
 - [ ] `cargo test --all-targets` passes
 - [ ] `cargo test --all-targets --release` passes
 - [ ] `cargo build --release --locked` passes
