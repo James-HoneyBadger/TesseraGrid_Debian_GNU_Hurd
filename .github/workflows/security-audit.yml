@@ -1,0 +1,31 @@
+name: Security audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cargo-audit:
+    name: Cargo audit (${{ matrix.component }})
+    strategy:
+      fail-fast: false
+      matrix:
+        component: [hurd-native, tessera-grid-rs]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install RustSec cargo-audit
+        run: cargo install cargo-audit --locked
+      - name: Audit committed lockfile without advisory exceptions
+        run: |
+          test -f "${{ matrix.component }}/Cargo.lock"
+          cargo audit --file "${{ matrix.component }}/Cargo.lock" --deny warnings
