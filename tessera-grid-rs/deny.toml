@@ -1,7 +1,8 @@
 # cargo-deny configuration: https://embarkstudios.github.io/cargo-deny/
 #
-# CI runs `cargo deny check` from this directory; `cargo audit` covers
-# advisories separately, so this file focuses on licenses, bans and sources.
+# The security workflow audits all committed lockfiles with cargo-audit.
+# This configuration also supports local cargo-deny checks for advisories,
+# licenses, bans and sources; no advisory exceptions are allowed.
 
 [graph]
 # Check the platform actually used by CI and release builds.
@@ -14,13 +15,7 @@ targets = [
 [advisories]
 db-path = "~/.cargo/advisory-db"
 db-urls = ["https://github.com/rustsec/advisory-db"]
-ignore = [
-  # quick-xml is a *build-time* dependency of wayland-scanner's proc macro, which
-  # parses the Wayland protocol XML bundled with the crate; no user input reaches
-  # it, and no wayland-scanner release accepts a fixed quick-xml yet.
-  "RUSTSEC-2026-0194",
-  "RUSTSEC-2026-0195",
-]
+ignore = []
 yanked = "deny"
 
 [licenses]
